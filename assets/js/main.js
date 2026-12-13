@@ -167,4 +167,25 @@
   stages.forEach(function (li) {
     li.addEventListener("mouseenter", function () { selectStage(li.getAttribute("data-stage")); });
   });
+
+  /* ---------- Vídeos do YouTube: a capa vira o player só ao clicar ---------- */
+  document.querySelectorAll("a.video__frame[data-yt]").forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      // Ctrl/Cmd + clique continua abrindo o YouTube em outra aba.
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return;
+      e.preventDefault();
+      var id = link.getAttribute("data-yt");
+      var frame = document.createElement("div");
+      frame.className = "video__frame is-playing";
+      var iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+      iframe.title = link.getAttribute("data-title") || "Vídeo da Ideário no YouTube";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.allowFullscreen = true;
+      frame.appendChild(iframe);
+      link.parentNode.replaceChild(frame, link);
+      iframe.focus();
+    });
+  });
 })();

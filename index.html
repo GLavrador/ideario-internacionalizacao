@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ideário · Projeto de Internacionalização</title>
-  <meta name="claude:search" content="Portfólio acadêmico de página única sobre a internacionalização da Ideário Comunicação, produtora audiovisual brasileira, com entrada em Portugal pela exportação de serviços. O leitor percorre dez seções por um índice lateral fixo, com gráfico do déficit em serviços, modelo de Uppsala, roda PDCA, tabela 5W2H e modos do GATS. Visual editorial em preto e amarelo, como um relatório de consultoria ou estudo de caso.">
+  <meta name="claude:search" content="Portfólio acadêmico de página única sobre a internacionalização da Ideário Comunicação, produtora audiovisual brasileira, com entrada em Portugal pela exportação de serviços. O leitor percorre dez seções por um índice lateral fixo, com vídeos do portfólio, gráfico do déficit em serviços, modelo de Uppsala, roda PDCA, tabela 5W2H, modos do GATS e contato da autora. Visual editorial em preto e amarelo, como um relatório de consultoria ou estudo de caso.">
   <meta name="description" content="Projeto acadêmico de internacionalização da Ideário Comunicação: entrada gradual em Portugal pela exportação transfronteiriça de serviços audiovisuais e de comunicação.">
   <meta name="theme-color" content="#141414">
 
@@ -50,7 +50,8 @@
         <li><a href="#consideracoes"><span class="toc__num">10</span>Considerações Finais</a></li>
       </ol>
       <ol class="toc__extra">
-        <li><a href="#notas"><span class="toc__num">+</span>Notas de validação e fontes</a></li>
+        <li><a href="#fontes"><span class="toc__num">+</span>Fontes e referências</a></li>
+        <li><a href="#contato"><span class="toc__num">@</span>Contato</a></li>
       </ol>
     </nav>
 
@@ -117,15 +118,16 @@
       </figure>
 
       <div class="hero__foot">
-        <div class="hero__project">
-          <p class="caps">Projeto de Internacionalização</p>
-          <h2>Levar estratégia, produção audiovisual premiada e comunicação ao mercado internacional.</h2>
-        </div>
+        <!-- Dados acadêmicos à esquerda; chamada institucional à direita -->
         <dl class="credits">
           <div><dt>Discente</dt><dd>Luma Vitória Gama da Silva</dd></div>
           <div><dt>Docente</dt><dd>Lucas Miranda Pinheiro</dd></div>
           <div><dt>Disciplina</dt><dd>História das Relações Internacionais II</dd></div>
         </dl>
+        <div class="hero__project">
+          <p class="caps">Projeto de Internacionalização</p>
+          <h2>Levar estratégia, produção audiovisual premiada e comunicação ao mercado internacional.</h2>
+        </div>
       </div>
 
       <a class="scroll-cue" href="#sobre"><span class="scroll-cue__line"></span>Começar a leitura</a>
@@ -138,43 +140,88 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow"><span class="eyebrow__num">02</span><span class="eyebrow__line"></span>Sobre a Ideário</p>
-          <h2 id="t-sobre" class="section-title">Posicionamento e <em>Frentes de Atuação</em></h2>
+          <h2 id="t-sobre" class="section-title section-title--dash">Posicionamento e <em>Frentes de Atuação</em></h2>
         </header>
 
-        <div class="split reveal">
-          <p class="lead">A empresa analisada neste portfólio é a Ideário Comunicação, atuante no mercado desde 2007 no segmento de comunicação integrada, com foco na criação de estratégias e produção de obras audiovisuais.</p>
-          <p class="muted">Ao longo de sua trajetória, a Ideário consolidou sua atuação ao unir o rigor estético e narrativo do cinema às demandas comerciais de marcas que buscam posicionamento sólido e resultados reais.</p>
+        <div class="prose reveal">
+          <p>A empresa analisada neste portfólio é a Ideário Comunicação, atuante no mercado desde 2007 no segmento de comunicação integrada, com foco na criação de estratégias e produção de obras audiovisuais.</p>
+          <p>Ao longo de sua trajetória, a Ideário consolidou sua atuação ao unir o rigor estético e narrativo do cinema às demandas comerciais de marcas que buscam posicionamento sólido e resultados reais.</p>
         </div>
 
-        <!-- Substitua os espaços reservados por <img src="..." alt="..."> mantendo a classe da proporção -->
-        <div class="gallery reveal" style="margin: clamp(40px, 6vw, 72px) 0;">
-          <figure class="placeholder">
-            <span><span class="placeholder__label">[INSERIR IMAGEM DE PRODUÇÃO AUDIOVISUAL]</span><span class="placeholder__hint">Frame ou bastidor de uma produção da Ideário · proporção 2,39:1</span></span>
-          </figure>
-          <figure class="placeholder placeholder--4x5">
-            <span><span class="placeholder__label">[INSERIR FOTOGRAFIA INSTITUCIONAL]</span><span class="placeholder__hint">Equipe ou estúdio</span></span>
-          </figure>
+        <!-- Portfólio audiovisual: os quatro vídeos destacados em ideario.com.br, do canal youtube.com/@ideariocom.
+             Cada capa é um link para o YouTube; com JavaScript, o clique abre o vídeo aqui mesmo. -->
+        <div class="portfolio reveal">
+          <div class="portfolio__head">
+            <p class="caps">Portfólio audiovisual</p>
+            <a class="portfolio__all" href="https://www.youtube.com/@ideariocom/videos" target="_blank" rel="noopener">Ver catálogo completo no YouTube <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="portfolio__grid">
+            <figure class="video video--featured">
+              <a class="video__frame" href="https://www.youtube.com/watch?v=3ig6YoeuGcE" data-yt="3ig6YoeuGcE" data-title="O Livro Mágico do Sertão" target="_blank" rel="noopener" aria-label="Assistir a O Livro Mágico do Sertão">
+                <img src="https://i.ytimg.com/vi/3ig6YoeuGcE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy">
+                <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              </a>
+              <figcaption><strong>O Livro Mágico do Sertão</strong><span>Melhor Filme Ficção · Cine Caatinga 2025 · 11:21</span></figcaption>
+            </figure>
+            <figure class="video">
+              <a class="video__frame" href="https://www.youtube.com/watch?v=U1BeA1WqIew" data-yt="U1BeA1WqIew" data-title="Teias que Transformam" target="_blank" rel="noopener" aria-label="Assistir a Teias que Transformam">
+                <img src="https://i.ytimg.com/vi/U1BeA1WqIew/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy">
+                <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              </a>
+              <figcaption><strong>Teias que Transformam</strong><span>Documentário institucional · 12:35</span></figcaption>
+            </figure>
+            <figure class="video">
+              <a class="video__frame" href="https://www.youtube.com/watch?v=1Ge2HzXVR_M" data-yt="1Ge2HzXVR_M" data-title="Além do Golpe" target="_blank" rel="noopener" aria-label="Assistir a Além do Golpe">
+                <img src="https://i.ytimg.com/vi/1Ge2HzXVR_M/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy">
+                <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              </a>
+              <figcaption><strong>Além do Golpe</strong><span>Seleção Oficial · Cine Caatinga 2025 · 9:45</span></figcaption>
+            </figure>
+            <figure class="video">
+              <a class="video__frame" href="https://www.youtube.com/watch?v=Cq7kh6kNj5I" data-yt="Cq7kh6kNj5I" data-title="Memorial do Sertão: Entre Lembranças e Paisagens" target="_blank" rel="noopener" aria-label="Assistir a Memorial do Sertão: Entre Lembranças e Paisagens">
+                <img src="https://i.ytimg.com/vi/Cq7kh6kNj5I/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy">
+                <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              </a>
+              <figcaption><strong>Memorial do Sertão</strong><span>Seleção Oficial · Cine Caatinga 2025 · 14:39</span></figcaption>
+            </figure>
+          </div>
         </div>
 
         <h3 class="h3 reveal">Quatro frentes de atuação</h3>
         <ol class="fronts reveal">
           <li>
-            <span class="fronts__num">01</span>
+            <div class="fronts__head">
+              <span class="fronts__num">01</span>
+              <!-- Câmera de cinema com dois rolos -->
+              <svg class="fronts__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="12" r="6"/><circle class="accent" cx="29" cy="11" r="7"/><circle cx="16" cy="12" r="1.2"/><circle class="accent" cx="29" cy="11" r="1.2"/><rect x="8" y="20" width="26" height="15" rx="1.5"/><path d="M34 24.5l8-4v14l-8-4"/><path d="M15 35l-4 9M27 35l4 9M21 35v9"/></svg>
+            </div>
             <h4 class="h4">Produção Audiovisual</h4>
             <p>Filmes institucionais, comerciais e campanhas desenvolvidos com direção, gravação e edição de padrão cinematográfico.</p>
           </li>
           <li>
-            <span class="fronts__num">02</span>
+            <div class="fronts__head">
+              <span class="fronts__num">02</span>
+              <!-- Rede de conexões entre pessoas -->
+              <svg class="fronts__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M20.6 20.8L12.4 13.6M27.4 20.8l8.2-7.2M20.6 27.2l-8.2 7.2M27.4 27.2l8.2 7.2"/><circle cx="10" cy="11.5" r="3.5"/><circle cx="38" cy="11.5" r="3.5"/><circle cx="10" cy="36.5" r="3.5"/><circle cx="38" cy="36.5" r="3.5"/><circle class="accent" cx="24" cy="24" r="5"/><path class="accent" d="M17 5.5a24 24 0 0 1 14 0M17 42.5a24 24 0 0 0 14 0"/></svg>
+            </div>
             <h4 class="h4">Social Estratégico</h4>
             <p>Conteúdo e gestão para redes sociais voltados à construção de autoridade, engajamento qualificado e conversão.</p>
           </li>
           <li>
-            <span class="fronts__num">03</span>
+            <div class="fronts__head">
+              <span class="fronts__num">03</span>
+              <!-- Alvo e flecha: posicionamento e planejamento -->
+              <svg class="fronts__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16"/><circle cx="22" cy="26" r="9.5"/><circle class="accent accent--fill" cx="22" cy="26" r="3"/><path class="accent" d="M24.5 23.5L40 8M36 4.5V12h7.5"/></svg>
+            </div>
             <h4 class="h4">Estratégia de Comunicação</h4>
             <p>Planejamento de posicionamento de marca, organização de conteúdo e conexão direta entre comunicação e resultados comerciais.</p>
           </li>
           <li>
-            <span class="fronts__num">04</span>
+            <div class="fronts__head">
+              <span class="fronts__num">04</span>
+              <!-- Palco com cortinas e luz central -->
+              <svg class="fronts__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 42h40M6 7h36"/><path d="M6 7v5c3 2.4 6 2.4 9 0 3 2.4 6 2.4 9 0 3 2.4 6 2.4 9 0 3 2.4 6 2.4 9 0V7"/><path d="M6 12v30h3c0-9 3-17 8.5-23.5M42 12v30h-3c0-9-3-17-8.5-23.5"/><path class="accent" d="M24 22l1.6 4.4L30 28l-4.4 1.6L24 34l-1.6-4.4L18 28l4.4-1.6z"/></svg>
+            </div>
             <h4 class="h4">Projetos Culturais</h4>
             <p>Idealização e produção de obras autorais e culturais que ampliam o repertório criativo e a relevância institucional da empresa.</p>
           </li>
@@ -185,19 +232,20 @@
         <h3 class="h3 reveal">Diferenciais competitivos</h3>
         <ul class="stats reveal">
           <li>
+            <span class="stats__kicker">Quase</span>
             <span class="stats__value">20</span>
-            <span class="stats__label">anos de trajetória e solidez no mercado <a class="flag" href="#notas">A confirmar</a></span>
-            <span class="stats__note">Desde 2007. Em 2026 a empresa completa 19 anos; os 20 anos se completam em 2027.</span>
+            <span class="stats__label">Anos de trajetória e solidez no mercado.</span>
+            <span class="stats__note">Desde 2007.</span>
           </li>
           <li>
-            <span class="stats__value">19<sup>+</sup></span>
-            <span class="stats__label">prêmios conquistados <a class="flag" href="#notas">A confirmar</a></span>
-            <span class="stats__note">O contador do site oficial mostra “19+”; o texto institucional fala em 19 prêmios.</span>
+            <span class="stats__kicker" aria-hidden="true"></span>
+            <span class="stats__value">19</span>
+            <span class="stats__label">Prêmios conquistados.</span>
           </li>
           <li>
+            <span class="stats__kicker" aria-hidden="true"></span>
             <span class="stats__value">20<sup>+</sup></span>
-            <span class="stats__label">marcas parceiras</span>
-            <span class="stats__note">Conforme o contador do site oficial da Ideário.</span>
+            <span class="stats__label">Marcas parceiras.</span>
           </li>
         </ul>
       </div>
@@ -213,9 +261,9 @@
           <p>Esse reconhecimento funciona como um ativo reputacional: uma credencial europeia que pode apoiar a estratégia de networking e o posicionamento internacional da Ideário. Ele não indica, por si só, a existência de mercado consumidor na Holanda.</p>
           <p class="award__coords">Roterdã · 51°55′N 4°29′L</p>
         </div>
-        <!-- Substitua por um registro real do prêmio (foto do troféu, certificado ou cerimônia) -->
-        <figure class="placeholder placeholder--4x5">
-          <span><span class="placeholder__label">[INSERIR REGISTRO DO PRÊMIO]</span><span class="placeholder__hint">Festival Camera Mundo · curta <i>Patuá</i></span></span>
+        <!-- Troféu do festival Camera Mundo. Imagem: ideario.com.br -->
+        <figure class="award__media">
+          <img src="assets/img/premio-camera-mundo.jpg" alt="Troféu do festival Camera Mundo, uma escultura escura em forma de câmera de cinema com dois rolos" width="864" height="1080" loading="lazy">
         </figure>
       </div>
     </section>
@@ -231,26 +279,11 @@
         </header>
 
         <div class="report">
-          <div class="reveal">
-            <p class="lead">A análise das contas externas brasileiras evidencia uma característica estrutural. Enquanto o país sustenta fortes superávits na balança comercial de bens, a conta de serviços registra déficits recorrentes.</p>
-            <p>De acordo com o Banco Central do Brasil, o déficit em serviços passou de US$ 4,3 bilhões em outubro de 2025 para US$ 5,1 bilhões em outubro de 2026. <span class="flag flag--ok" title="Conferido na Nota para a Imprensa do Banco Central de 26/11/2026">Fonte conferida</span></p>
+          <div class="prose reveal">
+            <p>A análise das contas externas brasileiras evidencia uma característica estrutural. Enquanto o país sustenta fortes superávits na balança comercial de bens, a conta de serviços registra déficits recorrentes.</p>
+            <p>De acordo com o Banco Central do Brasil, o déficit em serviços passou de US$ 4,3 bilhões em outubro de 2025 para US$ 5,1 bilhões em outubro de 2026.</p>
             <p>Esse saldo negativo é impulsionado majoritariamente por despesas com transportes, viagens internacionais, tecnologia da informação e propriedade intelectual.</p>
             <p>Outros segmentos, como produção audiovisual, publicidade e comunicação estratégica, apresentam potencial exportador, apoiados na reputação criativa do Brasil e na possibilidade de atender clientes internacionais remotamente.</p>
-
-            <p class="caps" style="margin-top: 40px; margin-bottom: 12px;">Contexto anual · 2025</p>
-            <div class="balance">
-              <div>
-                <span class="small muted">Superávit da balança de bens</span>
-                <span class="balance__value">US$ 60,0 bi</span>
-                <div class="balance__bar balance__bar--pos" style="width: 100%;"></div>
-              </div>
-              <div>
-                <span class="small muted">Déficit da conta de serviços</span>
-                <span class="balance__value balance__value--neg">US$ 52,9 bi</span>
-                <div class="balance__bar" style="width: 88.2%;"></div>
-              </div>
-            </div>
-            <p class="source" style="margin-top: 10px;">Em 2025, o déficit de serviços equivaleu a 88% do superávit de bens. Fonte: Banco Central do Brasil, Nota para a Imprensa de 26/01/2026.</p>
           </div>
 
           <div>
@@ -283,14 +316,7 @@
               </div>
               <figcaption class="chart__note">Os dois valores comparam o mesmo mês em anos diferentes. Eles não formam uma série histórica e não mostram a tendência dos meses intermediários.</figcaption>
             </figure>
-
-            <p class="caps" style="margin-top: 40px; margin-bottom: 4px;">Despesas líquidas em outubro de 2026</p>
-            <ul class="kpis reveal">
-              <li><span class="kpis__value">1,8 <small>US$ bi</small></span><span class="kpis__label">Transportes</span><span class="kpis__var">+40,3% sobre out/2025</span></li>
-              <li><span class="kpis__value">1,5 <small>US$ bi</small></span><span class="kpis__label">Viagens internacionais</span><span class="kpis__var">+36,5% sobre out/2025</span></li>
-              <li><span class="kpis__value">0,8 <small>US$ bi</small></span><span class="kpis__label">Telecomunicação, computação e informações</span><span class="kpis__var">+30,2% sobre out/2025</span></li>
-            </ul>
-            <p class="source" style="margin-top: 10px;">Fonte: <a href="https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202611_Texto_de_estatisticas_do_setor_externo.pdf" target="_blank" rel="noopener">Banco Central do Brasil, Estatísticas do Setor Externo, Nota para a Imprensa de 26/11/2026</a>.</p>
+            <p class="source" style="margin-top: 14px;">Fonte: <a href="https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202611_Texto_de_estatisticas_do_setor_externo.pdf" target="_blank" rel="noopener">Banco Central do Brasil, Estatísticas do Setor Externo, Nota para a Imprensa de 26/11/2026</a>.</p>
           </div>
         </div>
 
@@ -313,7 +339,7 @@
 
         <dl class="factsheet reveal">
           <div><dt>Empresa</dt><dd>Ideário Comunicação</dd></div>
-          <div><dt>Porte</dt><dd>Pequena empresa <a class="flag" href="#notas">A confirmar</a></dd></div>
+          <div><dt>Porte</dt><dd>Pequena empresa</dd></div>
           <div><dt>Sede</dt><dd>Irecê, Bahia, Brasil</dd></div>
           <div><dt>Portfólio exportável</dt><dd>Estratégia de comunicação, produção audiovisual, filmes institucionais, comerciais, projetos culturais e gestão de social estratégico.</dd></div>
           <div><dt>Mercado-alvo inicial</dt><dd>Portugal</dd></div>
@@ -331,7 +357,6 @@
             <svg class="conditions__icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="22" cy="22" r="18"/><path class="accent" d="M28 14.5a9 9 0 1 0 0 15M12 20h12M12 24.5h12"/></svg>
             <h3 class="h4">Competitividade de custos e receita em euro</h3>
             <p>A possibilidade de operar a partir do Brasil pode permitir que a empresa ofereça serviços audiovisuais a clientes estrangeiros com uma estrutura de custos brasileira e receitas contratadas em euros.</p>
-            <p class="caveat"><strong>Hipótese a validar:</strong> não há vantagem competitiva garantida. A viabilidade depende de precificação, custos, concorrência e qualidade percebida.</p>
           </li>
           <li>
             <svg class="conditions__icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 38h32"/><path class="accent" d="M10 38V18l12-9 12 9v20" stroke-dasharray="3 3"/><path d="M18 38v-9h8v9"/></svg>
@@ -352,23 +377,45 @@
           <h2 id="t-uppsala" class="section-title">Internacionalização Gradual e <em>Aprendizagem</em> de Mercado</h2>
         </header>
 
-        <div class="split">
-          <div class="reveal">
-            <p class="lead">Segundo o Modelo de Uppsala, desenvolvido pelos pesquisadores Jan Johanson e Jan-Erik Vahlne, a internacionalização deve ocorrer de forma gradual e incremental, à medida que a empresa acumula conhecimento sobre o mercado externo e reduz incertezas.</p>
-            <p>A <strong>distância psíquica</strong> corresponde ao conjunto de fatores que dificultam o fluxo de informações entre o país de origem e o país de destino. Quanto maior essa distância, maior a incerteza da empresa sobre o novo mercado.</p>
-          </div>
-          <div class="reveal">
-            <p class="caps" style="margin-bottom: 8px;">Fatores da distância psíquica</p>
-            <ul class="factors">
-              <li><span>01</span>Idioma</li>
-              <li><span>02</span>Cultura</li>
-              <li><span>03</span>Práticas comerciais</li>
-              <li><span>04</span>Sistema jurídico</li>
-              <li><span>05</span>Condições de mercado</li>
-              <li><span>06</span>Ambiente institucional</li>
-            </ul>
-          </div>
+        <!-- 1. Modelo de Uppsala -->
+        <div class="prose reveal">
+          <p>Segundo o Modelo de Uppsala, desenvolvido pelos pesquisadores Jan Johanson e Jan-Erik Vahlne, a internacionalização deve ocorrer de forma gradual e incremental, à medida que a empresa acumula conhecimento sobre o mercado externo e reduz incertezas.</p>
         </div>
+
+        <!-- 2. Distância psíquica -->
+        <h3 class="h3 subhead reveal">Distância Psíquica</h3>
+        <div class="prose reveal">
+          <p>A distância psíquica corresponde ao conjunto de fatores que dificultam o fluxo de informações entre o país de origem e o país de destino. Quanto maior essa distância, maior a incerteza da empresa sobre o novo mercado.</p>
+        </div>
+
+        <!-- 3. Fatores que compõem a distância psíquica -->
+        <p class="caps factors__title reveal">Fatores da distância psíquica</p>
+        <ul class="factors reveal">
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-9l-4.5 4v-4H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><path class="accent" d="M25 12h2a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-1v3.5L22.5 23H17a2 2 0 0 1-2-2v-1"/></svg>
+            <span class="factors__num">01</span>Idioma
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><ellipse class="accent" cx="16" cy="16" rx="5" ry="12"/><path d="M4.5 12h23M4.5 20h23"/></svg>
+            <span class="factors__num">02</span>Cultura
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11h20M19 6l5 5-5 5"/><path class="accent" d="M28 21H8M13 16l-5 5 5 5"/></svg>
+            <span class="factors__num">03</span>Práticas comerciais
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v21M10 27h12M6 9h20"/><path class="accent" d="M6 9l-3.5 8a3.5 2 0 0 0 7 0zM26 9l-3.5 8a3.5 2 0 0 0 7 0z"/></svg>
+            <span class="factors__num">04</span>Sistema jurídico
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27h24M8 26v-7M14 26v-11M20 26v-8M26 26V11"/><path class="accent" d="M5 15l7-6 6 4 9-8M22 5h5v5"/></svg>
+            <span class="factors__num">05</span>Condições de mercado
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path class="accent" d="M4 11L16 4l12 7z"/><path d="M7 14v10M12.3 14v10M19.7 14v10M25 14v10M4 27h24"/></svg>
+            <span class="factors__num">06</span>Ambiente institucional
+          </li>
+        </ul>
 
         <div class="callout callout--accent reveal" style="margin: clamp(40px, 6vw, 64px) 0;">
           <p class="caps">Aplicação ao caso da Ideário</p>
@@ -546,35 +593,40 @@
           <h2 id="t-gats" class="section-title">Exportação de Serviços sem Presença <em>Física</em> no Exterior</h2>
         </header>
 
-        <div class="split">
-          <p class="lead reveal">O GATS (General Agreement on Trade in Services, ou Acordo Geral sobre o Comércio de Serviços) é um acordo multilateral da Organização Mundial do Comércio, em vigor desde 1995, que estabelece regras para o comércio internacional de serviços.</p>
-          <div class="reveal">
-            <p class="caps" style="margin-bottom: 8px;">Os quatro modos de prestação</p>
-            <ol class="modes">
-              <li class="is-chosen">
-                <p class="modes__name"><span>Modo 1 · escolhido</span>Prestação transfronteiriça</p>
-                <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node node--accent" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><circle class="node" cx="128" cy="24" r="11"/><text x="128" y="28" text-anchor="middle">C</text><path class="flow" d="M36 24H112" stroke-dasharray="4 3"/><path class="flow" d="M106 19l6 5-6 5"/></svg>
-                <p>O serviço cruza a fronteira, enquanto prestador e consumidor permanecem em seus respectivos países.</p>
-              </li>
-              <li>
-                <p class="modes__name"><span>Modo 2</span>Consumo no exterior</p>
-                <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><circle class="node" cx="52" cy="24" r="9"/><text x="52" y="28" text-anchor="middle">C</text><path class="flow" d="M128 24H66"/><path class="flow" d="M72 19l-6 5 6 5"/></svg>
-                <p>O consumidor se desloca ao país do prestador para utilizar o serviço.</p>
-              </li>
-              <li>
-                <p class="modes__name"><span>Modo 3</span>Presença comercial</p>
-                <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><rect class="node" x="88" y="13" width="22" height="22"/><text x="99" y="28" text-anchor="middle">F</text><circle class="node" cx="134" cy="24" r="10"/><text x="134" y="28" text-anchor="middle">C</text><path class="flow" d="M36 24H84"/></svg>
-                <p>O prestador estabelece uma presença comercial no país estrangeiro.</p>
-              </li>
-              <li>
-                <p class="modes__name"><span>Modo 4</span>Presença de pessoas físicas</p>
-                <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><circle class="node" cx="98" cy="24" r="9"/><text x="98" y="28" text-anchor="middle">p</text><circle class="node" cx="132" cy="24" r="10"/><text x="132" y="28" text-anchor="middle">C</text><path class="flow" d="M36 24H84" stroke-dasharray="2 3"/><path class="flow" d="M78 19l6 5-6 5"/></svg>
-                <p>Profissionais deslocam-se temporariamente para outro país para prestar serviços.</p>
-              </li>
-            </ol>
-            <p class="caption">P: prestador · C: consumidor · F: filial no exterior · p: profissional em deslocamento temporário.</p>
-          </div>
+        <!-- 1. O que é o GATS -->
+        <div class="prose prose--wide reveal">
+          <p>O GATS (General Agreement on Trade in Services, ou Acordo Geral sobre o Comércio de Serviços) é um acordo multilateral da Organização Mundial do Comércio, em vigor desde 1995, que estabelece regras para o comércio internacional de serviços.</p>
         </div>
+
+        <!-- 2. Os quatro modos de prestação -->
+        <p class="caps modes__title reveal">Os quatro modos de prestação de serviços</p>
+        <ol class="modes reveal">
+          <li class="is-chosen">
+            <p class="modes__tag">Modo 1 <span>· modo escolhido</span></p>
+            <h3 class="modes__name">Prestação transfronteiriça</h3>
+            <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node node--accent" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><circle class="node" cx="128" cy="24" r="11"/><text x="128" y="28" text-anchor="middle">C</text><path class="flow" d="M36 24H112" stroke-dasharray="4 3"/><path class="flow" d="M106 19l6 5-6 5"/></svg>
+            <p>O serviço cruza a fronteira, enquanto prestador e consumidor permanecem em seus respectivos países.</p>
+          </li>
+          <li>
+            <p class="modes__tag">Modo 2</p>
+            <h3 class="modes__name">Consumo no exterior</h3>
+            <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><circle class="node" cx="52" cy="24" r="9"/><text x="52" y="28" text-anchor="middle">C</text><path class="flow" d="M128 24H66"/><path class="flow" d="M72 19l-6 5 6 5"/></svg>
+            <p>O consumidor se desloca ao país do prestador para utilizar o serviço.</p>
+          </li>
+          <li>
+            <p class="modes__tag">Modo 3</p>
+            <h3 class="modes__name">Presença comercial</h3>
+            <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><rect class="node" x="88" y="13" width="22" height="22"/><text x="99" y="28" text-anchor="middle">F</text><circle class="node" cx="134" cy="24" r="10"/><text x="134" y="28" text-anchor="middle">C</text><path class="flow" d="M36 24H84"/></svg>
+            <p>O prestador estabelece uma presença comercial no país estrangeiro.</p>
+          </li>
+          <li>
+            <p class="modes__tag">Modo 4</p>
+            <h3 class="modes__name">Presença de pessoas físicas</h3>
+            <svg viewBox="0 0 150 48" aria-hidden="true"><line class="border" x1="75" y1="2" x2="75" y2="46"/><circle class="node" cx="22" cy="24" r="11"/><text x="22" y="28" text-anchor="middle">P</text><circle class="node" cx="98" cy="24" r="9"/><text x="98" y="28" text-anchor="middle">p</text><circle class="node" cx="132" cy="24" r="10"/><text x="132" y="28" text-anchor="middle">C</text><path class="flow" d="M36 24H84" stroke-dasharray="2 3"/><path class="flow" d="M78 19l6 5-6 5"/></svg>
+            <p>Profissionais deslocam-se temporariamente para outro país para prestar serviços.</p>
+          </li>
+        </ol>
+        <p class="caption reveal">P: prestador · C: consumidor · F: filial no exterior · p: profissional em deslocamento temporário.</p>
 
         <div class="operation reveal">
           <p class="caps" style="margin-bottom: 12px;">A operação da Ideário no Modo 1</p>
@@ -611,8 +663,10 @@
             <li><span>04</span>Entregas</li>
             <li><span>05</span>Pagamentos internacionais</li>
           </ol>
-          <div class="split" style="margin-top: clamp(32px, 4vw, 48px);">
-            <p>A Ideário Comunicação, prestadora sediada no Brasil, firma contrato direto com uma empresa contratante em Portugal. As reuniões estratégicas, o envio de arquivos, as revisões audiovisuais, as entregas e os pagamentos internacionais ocorrem remotamente. Essa modalidade permite iniciar a operação internacional sem a necessidade de abertura imediata de filial no exterior.</p>
+          <div class="operation__text">
+            <div class="prose prose--wide">
+              <p>A Ideário Comunicação, prestadora sediada no Brasil, firma contrato direto com uma empresa contratante em Portugal. As reuniões estratégicas, o envio de arquivos, as revisões audiovisuais, as entregas e os pagamentos internacionais ocorrem remotamente. Essa modalidade permite iniciar a operação internacional sem a necessidade de abertura imediata de filial no exterior.</p>
+            </div>
             <div class="callout">
               <p class="caps">Exportar serviços não é se instalar no exterior</p>
               <p>No Modo 1, a Ideário continua sendo uma empresa brasileira. A exportação remota não lhe dá, automaticamente, os direitos de uma empresa estabelecida no mercado único europeu. Uma instalação física em Portugal corresponderia ao Modo 3 e exigiria constituir empresa e cumprir as regras locais.</p>
@@ -714,7 +768,7 @@
           <h2 id="t-consideracoes" class="section-title">Considerações <em>Finais</em></h2>
         </header>
 
-        <div class="closing__text measure reveal">
+        <div class="prose reveal">
           <p>A internacionalização de serviços representa uma oportunidade para pequenas empresas brasileiras superarem barreiras geográficas e se inserirem nas cadeias globais de valor.</p>
           <p>Ao longo deste portfólio, demonstrou-se que a Ideário Comunicação, mesmo sediada fora dos grandes centros econômicos, em Irecê–BA, reúne trajetória, repertório criativo e reconhecimento internacional que podem contribuir para uma estratégia de expansão.</p>
           <p>Com uma entrada gradual em Portugal baseada no Modo 1 do GATS, no Modelo de Uppsala e na gestão contínua via PDCA e 5W2H, a empresa poderá testar sua capacidade de atuação internacional, diversificar suas fontes de receita e levar sua estratégia e produção audiovisual ao mercado europeu de forma planejada.</p>
@@ -728,54 +782,50 @@
     </section>
 
     <!-- =====================================================================
-         NOTAS DE VALIDAÇÃO E FONTES
+         FONTES E REFERÊNCIAS
          ===================================================================== -->
-    <section id="notas" class="section" aria-labelledby="t-notas" data-title="Notas e fontes">
+    <section id="fontes" class="section" aria-labelledby="t-fontes" data-title="Fontes e referências">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow"><span class="eyebrow__num">+</span><span class="eyebrow__line"></span>Integridade do conteúdo</p>
-          <h2 id="t-notas" class="section-title">Notas de Validação e <em>Fontes</em></h2>
+          <p class="eyebrow"><span class="eyebrow__num">+</span><span class="eyebrow__line"></span>Referências</p>
+          <h2 id="t-fontes" class="section-title">Fontes e <em>Referências</em></h2>
         </header>
 
-        <ol class="notes reveal">
-          <li>
-            <span class="notes__status notes__status--warn">A confirmar</span>
-            <p><strong>“20 anos de trajetória”.</strong> A empresa atua desde 2007: em 2026 são 19 anos, e os 20 anos se completam em 2027. O site oficial usa “20 anos de estrada”. Confirmar a data de fundação e a forma de citar.</p>
-          </li>
-          <li>
-            <span class="notes__status notes__status--warn">A confirmar</span>
-            <p><strong>Número de prêmios.</strong> O contador do site oficial exibe “19+”, e o texto institucional descreve o prêmio de Roterdã como o primeiro de 19 prêmios. Confirmar se são 19 ou mais de 19.</p>
-          </li>
-          <li>
-            <span class="notes__status notes__status--warn">A confirmar</span>
-            <p><strong>Porte da empresa.</strong> O número de funcionários não é divulgado. Confirmar a classificação como pequena empresa.</p>
-          </li>
-          <li>
-            <span class="notes__status notes__status--warn">Hipótese</span>
-            <p><strong>Competitividade de custos e polos de Lisboa e Porto.</strong> São escolhas e hipóteses do plano, a validar na fase-piloto.</p>
-          </li>
-          <li>
-            <span class="notes__status notes__status--ok">Conferido</span>
-            <p><strong>Déficit em serviços em outubro.</strong> US$ 4,3 bilhões (out/2025) e US$ 5,1 bilhões (out/2026), conforme a Nota para a Imprensa do Banco Central de 26/11/2026.</p>
-          </li>
-          <li>
-            <span class="notes__status notes__status--ok">Conferido</span>
-            <p><strong>Marcas parceiras e Roterdã.</strong> O site oficial exibe “+20” marcas parceiras e cita o prêmio no festival Camera Mundo, em Roterdã, pelo curta <i>Patuá</i>. Nenhum detalhe além desses foi acrescentado.</p>
-          </li>
-          <li>
-            <span class="notes__status notes__status--ok">Conferido</span>
-            <p><strong>Paleta de cores.</strong> Extraída das variáveis CSS do site oficial: #FFC22C, #FFB000, #141414, #1E1E1E, #FFFFFF, #666666, #E2E2E2 e #F2F2F2.</p>
-          </li>
-        </ol>
-
-        <h3 class="h3 reveal" style="margin-top: clamp(56px, 7vw, 88px);">Fontes</h3>
         <ul class="refs reveal">
           <li><b>BANCO CENTRAL DO BRASIL.</b> Estatísticas do setor externo: nota para a imprensa. Brasília, 26 nov. 2026. Disponível em: <a href="https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202611_Texto_de_estatisticas_do_setor_externo.pdf" target="_blank" rel="noopener">bcb.gov.br</a>.</li>
           <li><b>BANCO CENTRAL DO BRASIL.</b> Estatísticas do setor externo: nota para a imprensa. Brasília, 26 jan. 2026. Disponível em: <a href="https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202601_Texto_de_estatisticas_do_setor_externo.pdf" target="_blank" rel="noopener">bcb.gov.br</a>.</li>
           <li><b>IDEÁRIO COMUNICAÇÃO.</b> Site institucional. Disponível em: <a href="https://ideario.com.br/" target="_blank" rel="noopener">ideario.com.br</a>. Acesso em: 13 dez. 2026.</li>
+          <li><b>IDEÁRIO COMUNICAÇÃO.</b> Canal Ideário no YouTube. Disponível em: <a href="https://www.youtube.com/@ideariocom" target="_blank" rel="noopener">youtube.com/@ideariocom</a>. Acesso em: 13 dez. 2026.</li>
           <li><b>JOHANSON, J.; VAHLNE, J.-E.</b> The internationalization process of the firm: a model of knowledge development and increasing foreign market commitments. <i>Journal of International Business Studies</i>, v. 8, n. 1, p. 23-32, 1977.</li>
           <li><b>ORGANIZAÇÃO MUNDIAL DO COMÉRCIO.</b> General Agreement on Trade in Services (GATS). Disponível em: <a href="https://www.wto.org/english/tratop_e/serv_e/gatsqa_e.htm" target="_blank" rel="noopener">wto.org</a>.</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTATO
+         ===================================================================== -->
+    <section id="contato" class="section section--alt" aria-labelledby="t-contato" data-title="Contato">
+      <div class="wrap contact">
+        <figure class="contact__photo reveal">
+          <img src="assets/img/luma.jpg" alt="Retrato de Luma Vitória Gama da Silva" width="848" height="1073" loading="lazy">
+        </figure>
+        <div class="contact__body reveal">
+          <p class="eyebrow"><span class="eyebrow__num">@</span><span class="eyebrow__line"></span>Contato</p>
+          <h2 id="t-contato" class="section-title">Entre em <em>contato</em></h2>
+          <p class="contact__name">Luma Vitória Gama da Silva</p>
+          <p class="contact__role">Discente · História das Relações Internacionais II</p>
+          <ul class="contact__list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.3-2 1.5a11.5 11.5 0 0 0 6.1 6.1l1.5-2 4.3 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg>
+              <span><span class="contact__label">Telefone</span><a href="tel:+557499347239">+55 (74) 9934-7239</a></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
+              <span><span class="contact__label">E-mail</span><a href="mailto:lumavitoriag96@gmail.com">lumavitoriag96@gmail.com</a></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 

@@ -24,8 +24,8 @@ As fontes (Fraunces e Manrope) vêm do Google Fonts. Sem internet, o site usa Ge
 ```
 index.html            conteúdo de todas as seções (textos editáveis aqui)
 assets/css/style.css  paleta, tipografia e layout
-assets/js/main.js     índice com seção ativa, progresso, menu móvel, animações e PDCA
-assets/img/           coloque aqui a logo e as fotos
+assets/js/main.js     índice com seção ativa, progresso, menu móvel, animações, PDCA e vídeos
+assets/img/           logo, troféu do prêmio e foto de contato
 ```
 
 ## Como editar
@@ -45,25 +45,15 @@ assets/img/           coloque aqui a logo e as fotos
   | `--cinza-claro` | `#F2F2F2` | fundos claros alternados |
 
 - **Logo:** `assets/img/logo-ideario.png` é a logo oficial (versão branca, para fundo escuro), baixada de ideario.com.br e recortada.
-- **Imagens:** procure no `index.html` os blocos `[INSERIR IMAGEM DE PRODUÇÃO AUDIOVISUAL]`, `[INSERIR FOTOGRAFIA INSTITUCIONAL]` e `[INSERIR REGISTRO DO PRÊMIO]`. Troque cada `<figure class="placeholder">…</figure>` por uma imagem, por exemplo:
-
-  ```html
-  <img src="assets/img/patua-premio.jpg" alt="Registro do prêmio do curta Patuá no festival Camera Mundo">
-  ```
-
+- **Prêmio:** `assets/img/premio-camera-mundo.jpg` é o troféu do festival Camera Mundo, da imagem publicada em ideario.com.br, sobre fundo amarelo da marca.
+- **Vídeos:** o bloco “Portfólio audiovisual” (seção 02) mostra os quatro vídeos que o site oficial destaca, do canal youtube.com/@ideariocom. Para trocar um vídeo, mude o código de 11 caracteres em `href`, `data-yt` e na capa (`i.ytimg.com/vi/<código>/maxresdefault.jpg`). O player só carrega quando a pessoa clica na capa.
+- **Contato:** a seção `CONTATO`, no fim de `index.html`, tem a foto (`assets/img/luma.jpg`), o telefone e o e-mail.
 - **Gráfico do déficit:** os valores ficam em `style="--v: 4.3;"` e `style="--v: 5.1;"` dentro da seção 03. Use apenas dados com fonte verificável.
 - **Novas seções:** copie uma `<section>` existente, dê um `id` novo e adicione o link correspondente no índice (`<nav class="toc">`).
 
-## O que ainda precisa de validação
+## Fontes
 
-Também listado na seção “Notas de validação e fontes” do próprio site.
-
-1. **“20 anos de trajetória”:** a empresa atua desde 2007, então completa 19 anos em 2026 e 20 em 2027.
-2. **Número de prêmios:** o site oficial mostra “19+” no contador e fala em 19 prêmios no texto.
-3. **Porte:** o número de funcionários não é divulgado.
-4. **Hipóteses do plano:** competitividade de custos e foco em Lisboa e Porto.
-
-Conferidos: o déficit em serviços de US$ 4,3 bi (out/2025) e US$ 5,1 bi (out/2026), na Nota para a Imprensa do Banco Central de 26/11/2026; “+20” marcas parceiras e o prêmio Camera Mundo (Roterdã, curta *Patuá*), no site oficial.
+As referências ficam na seção “Fontes e referências” do próprio site. Os números institucionais usados (quase 20 anos, desde 2007; 19 prêmios; 20+ marcas parceiras; pequena empresa) foram confirmados pela autora.
 
 ---
 
